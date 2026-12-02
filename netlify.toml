@@ -1,0 +1,8 @@
+# Situs statis: tidak ada proses build. Netlify cukup menyajikan isi folder ini.
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "no-cache"
